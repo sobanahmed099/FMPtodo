@@ -1,0 +1,106 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body{
+    background-color: whitesmoke;
+    height: 100vh;
+ }
+ .toDo{
+    padding: 20px;
+    margin-top: 15%;
+    margin-left: 25%;
+    width: 40%;
+    height: auto;
+    background-color: white;
+ }
+ h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-bottom: 5%;
+    margin-left: 30%;
+ }
+ .search{
+   width: 100%;
+   height: 37px;
+   background-color: #f6f6f6;
+   align-items: center;
+   border-radius: 20px;
+ }
+ input{
+    background-color: transparent;
+    font-size: 24px;
+    padding: 5px 5px 5px 10px;
+    border: none;
+    outline: none;
+    /* height: auto; */
+    width: 84%;
+    border-radius: 10px;
+ }
+ #btn{
+    border: none;
+    outline: none;
+    border-radius: 15%;
+    background-color: rgba(255, 68, 0, 0.74);
+    color: white;
+    width: 15%;
+    padding:10px;
+    cursor: pointer;
+
+ }
+
+ #toDoList{
+    padding: 20px;
+     
+ }
+ 
+ li{
+   display: flex;
+   justify-content: space-between;
+    list-style:none;
+    font-size: 24px;
+   word-wrap:break-word;
+   margin-bottom: 15px;
+
+
+    /* padding: 10px 8px 10px 40px; */
+ }
+ li .deletedButton{
+    background-color: red;
+    outline: none;
+    padding: 4px;
+    border: 1px solid black;
+    color: white;
+    font-family: Arial, Helvetica;
+    border-radius: 15px;
+    margin-right: 8px;
+    margin-left: 8px;
+
+    /* flex-shrink: 0; */
+ }
+ li .completedButton{
+    
+    background-color: rgba(37, 202, 37, 0.76);
+    outline: none;
+    padding: 4px 8px;
+    border: 1px solid black;
+    color: white;
+    font-family: Arial, Helvetica;
+    border-radius: 15px;
+ }
+
+
+
+ .divv{
+   display: inline;
+ }
+/* button{
+  color: white;
+  background-color: red;
+  outline: none;
+  border-radius: 30px;
+  border: none;
+  padding: 5px;
+  box-shadow: 2px 2px 3px yellow;
+ } */
